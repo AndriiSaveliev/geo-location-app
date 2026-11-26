@@ -20,6 +20,6 @@ Scan the QR code with the Expo Go app on your phone.
 
 ## Expo Snack
 
-Snack link: PASTE_SNACK_URL_HERE
+Snack link: (https://snack.expo.dev/@savelieva/geo-location-app)
 
 Note: the map works in Expo Go on a real phone (iOS or Android). The web preview in Snack does not support maps.
